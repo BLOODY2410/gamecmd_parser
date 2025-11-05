@@ -1,0 +1,11 @@
+D:\project\gamecmd_parser\target\debug\deps\pest_generator-b2467cbdddb61894.d: C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\lib.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\macros.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\docs.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\generator.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\parse_derive.rs
+
+D:\project\gamecmd_parser\target\debug\deps\libpest_generator-b2467cbdddb61894.rlib: C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\lib.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\macros.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\docs.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\generator.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\parse_derive.rs
+
+D:\project\gamecmd_parser\target\debug\deps\libpest_generator-b2467cbdddb61894.rmeta: C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\lib.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\macros.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\docs.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\generator.rs C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\parse_derive.rs
+
+C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\lib.rs:
+C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\macros.rs:
+C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\docs.rs:
+C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\generator.rs:
+C:\Users\dsadf\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pest_generator-2.8.3\src\parse_derive.rs:

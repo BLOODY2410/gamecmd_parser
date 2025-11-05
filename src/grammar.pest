@@ -1,0 +1,11 @@
+set_cmd = {
+  "set" ~ " "+ ~
+  (ASCII_ALPHANUMERIC | "_")+ ~
+  " "* ~ "=" ~ " "* ~
+  (
+      "\"" ~ (!"\"" ~ ANY)* ~ "\""
+    | ASCII_DIGIT+
+    | (ASCII_ALPHANUMERIC | "_")+
+  ) ~
+  EOI
+}
