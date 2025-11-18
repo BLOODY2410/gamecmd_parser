@@ -1,11 +1,21 @@
-set_cmd = {
-  "set" ~ " "+ ~
-  (ASCII_ALPHANUMERIC | "_")+ ~
-  " "* ~ "=" ~ " "* ~
-  (
-      "\"" ~ (!"\"" ~ ANY)* ~ "\""
-    | ASCII_DIGIT+
-    | (ASCII_ALPHANUMERIC | "_")+
-  ) ~
-  EOI
-}
+command = { SOI ~ (set_cmd | teleport_cmd | give_cmd) ~ EOI }
+
+set_cmd = { "set" ~ WS+ ~ ident ~ WS* ~ "=" ~ WS* ~ value }
+
+teleport_cmd = { "teleport" ~ WS+ ~ coord ~ WS+ ~ coord }
+
+give_cmd = { "give" ~ WS+ ~ ident ~ WS+ ~ "amount" ~ WS* ~ "=" ~ WS* ~ int }
+
+coord = { axis ~ WS* ~ "=" ~ WS* ~ int }
+
+axis = { "x" | "y" }
+
+value = { string | int | ident }
+
+ident = @{ (ASCII_ALPHA | "_") ~ (ASCII_ALPHANUMERIC | "_")* }
+
+int = @{ "-"? ~ ASCII_DIGIT+ }
+
+string = @{ "\"" ~ (!"\"" ~ ANY)* ~ "\"" }
+
+WS = _{ " " | "\t" }

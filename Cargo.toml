@@ -7,6 +7,8 @@ description = "A simple parser that checks if game console commands are written 
 [dependencies]
 pest = "2.7"
 pest_derive = "2.7"
+thiserror = "2.0.17"
+clap = { version = "4.5", features = ["derive"] }
 
 [dev-dependencies]
 anyhow = "1.0"

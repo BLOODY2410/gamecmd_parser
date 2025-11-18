@@ -26,13 +26,6 @@ teleport x=0 y=0
 give item="sword" amount=2
 give resource=gold amount=500
 
-# say 
-say "Welcome, hero!"
-say "hello"
-
-# spawn
-spawn enemy goblin at x=5 y=7
-spawn enemy dragon at x=100 y=200
 ```
 
 

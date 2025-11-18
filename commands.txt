@@ -1,0 +1,5 @@
+set health = 100
+set player_name = "Artem"
+teleport x=10 y=20
+give sword amount=2
+some garbage line
